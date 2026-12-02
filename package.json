@@ -1,0 +1,22 @@
+{
+  "name": "mentorconnect",
+  "version": "1.0.0",
+  "description": "Centralized AI-Assisted College Mentorship & Student Progress Platform",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c cyan,magenta \"node --watch server/index.js\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix client run build",
+    "start": "node server/index.js",
+    "db:init": "node server/dbCli.js init",
+    "db:clean": "node server/dbCli.js clean",
+    "db:stats": "node server/dbCli.js stats"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
