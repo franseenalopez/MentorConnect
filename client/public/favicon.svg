@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="mcBg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F2A3D" />
+      <stop offset="55%" stop-color="#1C4959" />
+      <stop offset="100%" stop-color="#138487" />
+    </linearGradient>
+    <linearGradient id="mcAccent" x1="14" y1="16" x2="50" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EEB96E" />
+      <stop offset="100%" stop-color="#C0DE9D" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#mcBg)" stroke="#C0DE9D" stroke-opacity="0.35" stroke-width="2" />
+  <!-- Graduation Cap -->
+  <path d="M32 15L11 25.5L32 36L53 25.5L32 15Z" fill="url(#mcAccent)" />
+  <path d="M20 31.5V41.5C20 45 25.4 48 32 48C38.6 48 44 45 44 41.5V31.5L32 37.5L20 31.5Z" fill="#FFFFFF" fill-opacity="0.92" />
+  <path d="M49 27.5V39" stroke="#EEB96E" stroke-width="2.6" stroke-linecap="round" />
+  <circle cx="49" cy="41.5" r="2.5" fill="#EEB96E" />
+</svg>
